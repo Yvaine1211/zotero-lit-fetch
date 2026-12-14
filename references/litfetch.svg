@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 280" width="1120" height="280" role="img" aria-labelledby="title desc">
+  <title id="title">Zotero LitFetch</title>
+  <desc id="desc">A stack of research papers with a gold bookmark, encircled by a search lens.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".3">
+      <stop stop-color="#10293a"/><stop offset="1" stop-color="#0d444e"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#b2e9db" opacity=".28"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="280" rx="20" fill="url(#sky)"/>
+  <rect x="650" width="458" height="280" fill="url(#dots)"/>
+  <g transform="translate(56 43)">
+    <path d="M0 5 17 0 34 5 34 31 17 26 0 31Z" fill="#77ddc7"/>
+    <path d="M17 0V26" stroke="#10293a" stroke-width="3"/>
+    <path d="M22 1V18L26 15 30 18V4" fill="#ffcb77"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="107" y="66" fill="#92e3d2" font-size="16" font-weight="bold" letter-spacing="4">RESEARCH TOOLS</text>
+    <text x="51" y="161" fill="#f8f7ee" font-family="Georgia,'Times New Roman',serif" font-size="86" letter-spacing="-3">Zotero <tspan font-style="italic" fill="#93ead6">LitFetch</tspan></text>
+    <g transform="translate(56 202)" font-size="17" font-weight="bold" text-anchor="middle">
+      <rect width="80" height="34" rx="8" fill="#ffd084"/>
+      <text x="40" y="23" fill="#15313a">v4.2</text>
+      <rect x="92" width="145" height="34" rx="8" stroke="#7db9bb" fill="none"/>
+      <text x="164" y="23" fill="#def0ef">Python 3.9+</text>
+      <rect x="249" width="186" height="34" rx="8" stroke="#7db9bb" fill="none"/>
+      <path d="m266 17 5 5 9-11" stroke="#93ead6" fill="none" stroke-width="3"/>
+      <text x="352" y="23" fill="#def0ef">80 tests passed</text>
+    </g>
+  </g>
+  <g transform="translate(883 139)">
+    <g stroke="#72cabc" fill="none" opacity=".56">
+      <circle r="129"/><circle r="117" stroke-dasharray="2 7"/>
+      <ellipse rx="209" ry="65" transform="rotate(-24)"/>
+    </g>
+    <circle cx="-129" r="5" fill="#ffcb77"/><circle cx="158" cy="-94" r="5" fill="#97ead6"/>
+    <rect x="-73" y="-87" width="128" height="173" rx="8" fill="#2b797d" stroke="#10293a" stroke-width="3" transform="rotate(-17)"/>
+    <rect x="-66" y="-89" width="128" height="173" rx="8" fill="#86d8c8" stroke="#10293a" stroke-width="3" transform="rotate(-5)"/>
+    <g transform="rotate(7)">
+      <rect x="-57" y="-91" width="128" height="173" rx="8" fill="#fff9e9" stroke="#10293a" stroke-width="3"/>
+      <path d="M26-90h24v53L38-47 26-37Z" fill="#f6b74c"/>
+      <path d="M-38-62H10M-38-50H0" stroke="#163748" stroke-width="6"/>
+      <path d="M-38-26h86m-86 12h70M-38-2h86M-38 10h54M-38 32h86m-86 12h77m-77 12h62" stroke="#87a8a3" stroke-width="4"/>
+    </g>
+    <path d="m84 65 42 42" stroke="#10293a" stroke-width="22" stroke-linecap="round"/>
+    <path d="m84 65 42 42" stroke="#ffcb77" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="54" cy="36" r="46" stroke="#10293a" stroke-width="13" fill="#bbece2" fill-opacity=".74"/>
+    <circle cx="54" cy="36" r="46" stroke="#ffcb77" stroke-width="6" fill="none"/>
+    <path d="m32 35 14 14 29-30" stroke="#105058" stroke-width="8" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>
