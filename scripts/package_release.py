@@ -16,6 +16,7 @@ INSTALL_FILES = (
     "README.md",
     "requirements.txt",
     "SKILL.md",
+    "references/litfetch.svg",
     "references/collect.md",
     "references/discovery.md",
     "references/setup.md",
