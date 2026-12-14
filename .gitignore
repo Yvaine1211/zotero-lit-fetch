@@ -5,6 +5,7 @@ scripts/__pycache__/
 tests/__pycache__/
 *.pyc
 *.zip
+!/dist/zotero-lit-fetch-v4.2.zip
 .env
 .env.*
 .venv/
