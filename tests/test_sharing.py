@@ -193,6 +193,21 @@ class LocalTests(unittest.TestCase):
                          ["needs_review", "needs_review", "pending"])
         self.assertEqual(records[2]["metadata"]["title"], "Example")
 
+    def test_installer_includes_local_banner_and_excludes_build_notes(self):
+        import xml.etree.ElementTree as ET
+
+        target = self.directory / "guide.zip"
+        self.assertEqual(package_release.main(["--install", "--output", str(target)]), 0)
+        with zipfile.ZipFile(target) as archive:
+            root = "zotero-lit-fetch/"
+            guide = archive.read(root + "README.md").decode("utf-8")
+            self.assertNotIn("## 维护者", guide)
+            self.assertIn("(references/litfetch.svg)", guide)
+            svg = ET.fromstring(archive.read(root + "references/litfetch.svg"))
+            self.assertEqual(svg.tag, "{http://www.w3.org/2000/svg}svg")
+            self.assertFalse(any(e.tag.endswith("script") for e in svg.iter()))
+            self.assertFalse(any(name.endswith(".zip") for name in archive.namelist()))
+
     def test_install_guide_links_demos_and_private_files(self):
         target = self.directory / "install.zip"
         self.assertEqual(package_release.main(["--install", "--output", str(target)]), 0)
